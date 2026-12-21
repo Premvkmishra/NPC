@@ -1,0 +1,58 @@
+{
+  "expo": {
+    "name": "NPC",
+    "slug": "npc-quests",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "npc",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#efe8da"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.npcapp.quests",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "NPC uses your location to discover nearby side quests, places, and events.",
+        "NSCameraUsageDescription": "NPC uses your camera so you can attach a photo memory when completing a side quest.",
+        "NSPhotoLibraryUsageDescription": "NPC lets you attach a photo from your library when completing a side quest."
+      }
+    },
+    "android": {
+      "package": "com.npcapp.quests",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#efe8da"
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "CAMERA",
+        "READ_MEDIA_IMAGES"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "NPC uses your location to discover nearby side quests, places, and events."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "NPC lets you attach a photo memory when completing a side quest.",
+          "cameraPermission": "NPC uses your camera so you can attach a photo memory when completing a side quest."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
